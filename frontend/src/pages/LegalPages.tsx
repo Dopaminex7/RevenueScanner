@@ -5,7 +5,7 @@ export function PrivacyPage() {
       <p className="muted">Última actualización: septiembre 2026.</p>
       <h2>Tú decides qué analizar</h2>
       <p>
-        Revenue Scanner <strong>no necesita que conectes tu cuenta de WhatsApp</strong>. Solo analizamos el texto que
+        Deal Scan <strong>no necesita que conectes tu cuenta de WhatsApp</strong>. Solo analizamos el texto que
         tú decides pegar o el archivo .txt que tú decides subir.
       </p>
       <h2>Qué hacemos con tu texto</h2>
@@ -46,7 +46,7 @@ export function TermsPage() {
       <p className="muted">Última actualización: septiembre 2026.</p>
       <h2>El servicio</h2>
       <p>
-        Revenue Scanner analiza texto exportado de WhatsApp y sugiere <strong>posibles</strong> oportunidades
+        Deal Scan analiza texto exportado de WhatsApp y sugiere <strong>posibles</strong> oportunidades
         comerciales. Los resultados son orientativos y no garantizan ventas ni afirman pérdidas con certeza.
       </p>
       <h2>Uso aceptable</h2>

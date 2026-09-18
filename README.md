@@ -1,4 +1,4 @@
-# Revenue Scanner
+# Deal Scan
 
 **Encuentra las ventas que estás dejando escapar en WhatsApp.**
 

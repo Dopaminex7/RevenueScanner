@@ -40,7 +40,7 @@ export function LandingPage() {
             <p className="eyebrow">Para negocios que venden por WhatsApp · México y LATAM</p>
             <h1>¿Cuántas ventas estás dejando escapar en WhatsApp?</h1>
             <p className="lede">
-              Revenue Scanner analiza tus conversaciones y encuentra clientes que podrían necesitar seguimiento.
+              Deal Scan analiza tus conversaciones y encuentra clientes que podrían necesitar seguimiento.
             </p>
             <div className="cta-row">
               <Link to="/analizar" className="btn btn-primary btn-lg">

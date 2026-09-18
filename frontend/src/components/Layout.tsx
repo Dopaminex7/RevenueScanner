@@ -5,7 +5,7 @@ export function Header() {
   return (
     <header className="site-header">
       <div className="container header-inner">
-        <Link to="/" className="brand" aria-label="Revenue Scanner inicio">
+        <Link to="/" className="brand" aria-label="Deal Scan inicio">
           <span className="brand-mark" aria-hidden="true">
             <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
               <rect x="3" y="3" width="18" height="18" rx="5" fill="#0F766E" />
@@ -13,7 +13,7 @@ export function Header() {
             </svg>
           </span>
           <span className="brand-text">
-            Revenue <strong>Scanner</strong>
+            Deal <strong>Scan</strong>
           </span>
         </Link>
         <nav className="main-nav" aria-label="Navegación principal">
@@ -37,7 +37,7 @@ export function Footer() {
     <footer className="site-footer">
       <div className="container footer-grid">
         <div>
-          <p className="footer-brand">Revenue Scanner</p>
+          <p className="footer-brand">Deal Scan</p>
           <p className="muted">Encuentra las ventas que estás dejando escapar en WhatsApp.</p>
           <p className="muted small">Hecho para negocios en México y LATAM.</p>
         </div>
@@ -49,7 +49,7 @@ export function Footer() {
         </nav>
       </div>
       <div className="container footer-bottom">
-        <small>© {new Date().getFullYear()} Revenue Scanner. Todos los derechos reservados.</small>
+        <small>© {new Date().getFullYear()} Deal Scan. Todos los derechos reservados.</small>
       </div>
     </footer>
   );

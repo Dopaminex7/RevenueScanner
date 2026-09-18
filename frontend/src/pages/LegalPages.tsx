@@ -77,7 +77,7 @@ export function ContactPage() {
       <p className="muted">¿Dudas, errores o sugerencias? Te leemos.</p>
       <div className="card">
         <p>
-          Escríbenos a <strong>hola@revenuescanner.mx</strong>
+          Próximamente
         </p>
         <p className="muted small">
           Incluye qué esperabas, qué pasó y (sin datos sensibles) los pasos para reproducirlo. No nos envíes
